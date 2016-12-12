@@ -13,3 +13,5 @@ Registration
 
 Für die Gestaltung der Struktur der Anzeigen auf der Seite gibt ein schönes App von StepStone herunterzuladen, wo es einfach und klar ist.
 ![](http://a1.mzstatic.com/eu/r30/Purple71/v4/9b/c3/80/9bc380ba-3288-07f2-2b9a-131a5bb63123/screen696x696.jpeg)
+
+Statt der Arbeitgeber kann man immer den Anbieter der Anzeige stellen. (Eine Kleine Kugel mit dem Profil-Bild)
