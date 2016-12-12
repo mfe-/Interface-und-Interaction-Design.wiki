@@ -15,3 +15,6 @@ Für die Gestaltung der Struktur der Anzeigen auf der Seite gibt ein schönes Ap
 ![](http://a1.mzstatic.com/eu/r30/Purple71/v4/9b/c3/80/9bc380ba-3288-07f2-2b9a-131a5bb63123/screen696x696.jpeg)
 
 Statt der Arbeitgeber kann man immer den Anbieter der Anzeige stellen. (Eine Kleine Kugel mit dem Profil-Bild)
+
+![](https://storage.designcrowd.com/design_img/1509628/2239/2239_7662277_1509628_dc8ad50a_image.jpg)
+Menü auszuwählen (Profile, Hilfesuche, Hilfeanbieten)
